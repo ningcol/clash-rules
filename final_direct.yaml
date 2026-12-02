@@ -1,7 +1,7 @@
 #########################################
 # 作者: ningcol
 # 项目地址: https://github.com/ningcol/clash-rules
-# 更新时间: 2026-12-01T09:46:26Z
+# 更新时间: 2026-12-02T16:37:41Z
 # 说明: 本文件为自动生成的 Clash DIRECT 规则（behavior: domain）。
 #########################################
 payload:
@@ -1503,8 +1503,6 @@ payload:
   - '+.123hala.com'
   - '+.123hao.com'
   - '+.123huaiyun.com'
-  - '+.123juzi.com'
-  - '+.123juzi.net'
   - '+.123kanfang.com'
   - '+.123langlang.com'
   - '+.123lm.com'
@@ -8544,6 +8542,7 @@ payload:
   - '+.95xiu.com'
   - '+.95ye.com'
   - '+.95yijing.com'
+  - '+.95ykf.com'
   - '+.960123.com'
   - '+.960638.com'
   - '+.96090090.com'
@@ -19756,6 +19755,7 @@ payload:
   - '+.chatopera.com'
   - '+.chatppt.com'
   - '+.chatqp.net'
+  - '+.chatterflycdn.com'
   - '+.chatvgx.com'
   - '+.chatyygpt.com'
   - '+.chawo.com'
@@ -20782,6 +20782,7 @@ payload:
   - '+.chinahosesupply.com'
   - '+.chinahotelgz.com'
   - '+.chinahpa.org'
+  - '+.chinahpsy.com'
   - '+.chinahqjjw.com'
   - '+.chinahr.com'
   - '+.chinahrt.com'
@@ -63433,6 +63434,7 @@ payload:
   - '+.meiyujt.net'
   - '+.meiyuko.com'
   - '+.meiyuwang.com'
+  - '+.meizgd.com'
   - '+.meizhan.com'
   - '+.meizhandian.com'
   - '+.meizhanggui.cc'
@@ -72823,7 +72825,9 @@ payload:
   - '+.qifeng-safety.com'
   - '+.qifeng.com'
   - '+.qifenxiao.com'
+  - '+.qifu.com'
   - '+.qifu.me'
+  - '+.qifu.tech'
   - '+.qifuip.com'
   - '+.qigonggate.com'
   - '+.qigongworld.net'
@@ -82941,6 +82945,7 @@ payload:
   - '+.styles-sys.com'
   - '+.stzc.com'
   - '+.stztz.com'
+  - '+.stzy.com'
   - '+.stzzx.com'
   - '+.su-jiao.com'
   - '+.su-long.com'
@@ -90758,6 +90763,7 @@ payload:
   - '+.viczz.com'
   - '+.vid12060hl.com'
   - '+.viday.org'
+  - '+.vidda.tv'
   - '+.videaba.com'
   - '+.videasoft.com'
   - '+.video-study.com'

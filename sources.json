@@ -11,10 +11,10 @@
     "https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Clash/Claude/Claude.list": 3
   },
   "direct": {
-    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt": 110250
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/direct.txt": 110256
   },
   "icloud": {
-    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/icloud.txt": 52
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/icloud.txt": 53
   },
   "microsoft": {
     "https://raw.githubusercontent.com/ACL4SSR/ACL4SSR/refs/heads/master/Clash/Bing.list": 3,
@@ -22,11 +22,11 @@
     "https://ruleset.skk.moe/Clash/non_ip/microsoft.txt": 81
   },
   "proxy": {
-    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt": 27294
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/proxy.txt": 27291
   },
   "reject": {
-    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt": 207910,
-    "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/Filters/AWAvenue-Ads-Rule-Clash.yaml": 981,
+    "https://raw.githubusercontent.com/Loyalsoldier/clash-rules/release/reject.txt": 208263,
+    "https://raw.githubusercontent.com/TG-Twilight/AWAvenue-Ads-Rule/refs/heads/main/Filters/AWAvenue-Ads-Rule-Clash.yaml": 980,
     "https://raw.githubusercontent.com/qq5460168/AD886/refs/heads/main/clash_meta.yaml": 17290
   },
   "speedtest": {

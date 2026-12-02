@@ -1,7 +1,7 @@
 #########################################
 # 作者: ningcol
 # 项目地址: https://github.com/ningcol/clash-rules
-# 更新时间: 2026-12-01T09:46:26Z
+# 更新时间: 2026-12-02T16:37:41Z
 # 说明: 本文件为自动生成的 Clash PROXY 规则（behavior: domain）。
 #########################################
 payload:
@@ -1347,6 +1347,7 @@ payload:
   - '+.alibabacloud.com.my'
   - '+.alibabacloud.com.sg'
   - '+.alibabacloud.com.tw'
+  - '+.alibabacloudsso.com'
   - '+.alicloud.com'
   - '+.alienware.ae'
   - '+.alienware.at'
