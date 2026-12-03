@@ -1,7 +1,7 @@
 #########################################
 # 作者: ningcol
 # 项目地址: https://github.com/ningcol/clash-rules
-# 更新时间: 2026-12-02T16:37:41Z
+# 更新时间: 2026-12-03T20:55:38Z
 # 说明: 本文件为自动生成的 Clash DIRECT 规则（behavior: domain）。
 #########################################
 payload:
@@ -36078,6 +36078,7 @@ payload:
   - '+.gdolai.com'
   - '+.gdou.com'
   - '+.gdpace.com'
+  - '+.gdpass.com'
   - '+.gdpcdz.com'
   - '+.gdpdd.com'
   - '+.gdpengquan.com'
@@ -41066,6 +41067,7 @@ payload:
   - '+.gzmpc.com'
   - '+.gzmri.com'
   - '+.gzmstech.com'
+  - '+.gzmtr.cc'
   - '+.gzmtr.com'
   - '+.gzmtrticket.com'
   - '+.gzmylike.com'
@@ -79205,6 +79207,7 @@ payload:
   - '+.shenzhenjgw.com'
   - '+.shenzhenlianhua.com'
   - '+.shenzhenmakerfaire.com'
+  - '+.shenzhenmc.com'
   - '+.shenzhenshouxin.com'
   - '+.shenzhenshuixie.com'
   - '+.shenzhentong.com'
@@ -103042,6 +103045,7 @@ payload:
   - '+.yoyokko.com'
   - '+.yoyoogo.com'
   - '+.yoyosc.com'
+  - '+.yoyoticket.com'
   - '+.yoyotown.com'
   - '+.yoyou.com'
   - '+.yoytang.com'
